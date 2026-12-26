@@ -1,0 +1,53 @@
+.game-header {
+  margin-bottom: 20px;
+}
+
+.game-header p {
+  color: #94A3B8;
+}
+
+.order-form h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.account-field {
+  margin-bottom: 12px;
+}
+
+.account-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #CBD5E1;
+}
+
+.nominal-grid,
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.option-button {
+  padding: 12px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  text-align: left;
+  cursor: pointer;
+}
+
+.option-button.selected {
+  border-color: #38BDF8;
+  background-color: #0C4A6E;
+}
+
+.order-form .btn-primary {
+  margin-top: 12px;
+}
+
+.receipt-box {
+  border-color: #22C55E;
+}

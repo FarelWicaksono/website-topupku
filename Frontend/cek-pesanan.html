@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Pesanan - SBEGAMERS</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/cek-pesanan.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">SBEGAMERS</a>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="cek-pesanan.html">Cek Pesanan</a>
+      <a class="btn-primary" id="nav-auth-link" href="login.html">Masuk</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Cek Status Pesanan</h1>
+      <form id="search-order-form" class="search-order-form">
+        <input type="text" id="order-id-input" placeholder="Masukkan ID Pesanan (contoh: SBE-1001)" required>
+        <button type="submit" class="btn-primary">Cari</button>
+      </form>
+      <div id="order-result"></div>
+    </section>
+
+    <section class="card">
+      <h2>Riwayat Pesanan Akun</h2>
+      <div id="order-history"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 SBEGAMERS. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/dummy-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cek-pesanan.js"></script>
+</body>
+</html>

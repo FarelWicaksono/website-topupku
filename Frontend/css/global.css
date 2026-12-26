@@ -1,0 +1,104 @@
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Navbar umum */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #1E293B;
+  border-bottom: 1px solid #334155;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #38BDF8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Kartu & input umum */
+.card {
+  background-color: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"] {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  font-size: 15px;
+}
+
+/* Tombol umum */
+.btn-primary {
+  display: inline-block;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0284C7;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #0369A1;
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background-color: #1E293B;
+  color: #F8FAFC;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px 16px;
+  color: #94A3B8;
+  font-size: 14px;
+}

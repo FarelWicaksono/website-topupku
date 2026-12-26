@@ -1,0 +1,76 @@
+.hero-banner {
+  background-color: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 36px 24px;
+  margin-bottom: 24px;
+}
+
+.hero-banner h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.hero-banner p {
+  color: #CBD5E1;
+}
+
+.catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.catalog-controls input[type="search"] {
+  flex: 1;
+  min-width: 220px;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-button {
+  padding: 10px 18px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background-color: #1E293B;
+  color: #CBD5E1;
+  cursor: pointer;
+}
+
+.tab-button.active {
+  background-color: #0284C7;
+  border-color: #0284C7;
+  color: #FFFFFF;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.game-card {
+  display: block;
+  background-color: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.game-card:hover {
+  border-color: #38BDF8;
+}
+
+.game-card h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.game-card p {
+  font-size: 13px;
+  color: #94A3B8;
+}

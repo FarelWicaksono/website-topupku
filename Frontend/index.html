@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SBEGAMERS - Top-Up Game Play Store &amp; Steam</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">SBEGAMERS</a>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="cek-pesanan.html">Cek Pesanan</a>
+      <a class="btn-primary" id="nav-auth-link" href="login.html">Masuk</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Banner promo Beranda -->
+    <section class="hero-banner">
+      <h1>Top-Up Game Cepat &amp; Terpercaya</h1>
+      <p>Pilih game Play Store atau Steam favoritmu, bayar mudah, dan proses otomatis.</p>
+    </section>
+
+    <!-- Pencarian dan tab kategori -->
+    <section class="catalog-controls">
+      <input type="search" id="search-game" placeholder="Cari game...">
+      <div class="category-tabs">
+        <button type="button" class="tab-button active" data-category="playstore">Play Store</button>
+        <button type="button" class="tab-button" data-category="steam">Steam</button>
+      </div>
+    </section>
+
+    <!-- Daftar game dirender oleh js/index.js -->
+    <section class="game-grid" id="game-list"></section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 SBEGAMERS. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/games-data.js"></script>
+  <script src="js/dummy-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

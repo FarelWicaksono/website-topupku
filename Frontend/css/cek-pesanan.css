@@ -1,0 +1,23 @@
+.search-order-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+
+.search-order-form input[type="text"] {
+  flex: 1;
+}
+
+.history-item {
+  padding: 12px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #0F172A;
+  margin-top: 10px;
+}
+
+.history-item p {
+  font-size: 14px;
+  color: #CBD5E1;
+}
